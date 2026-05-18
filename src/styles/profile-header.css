@@ -1,0 +1,100 @@
+.profile-header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 100%;
+   max-width: 90%;
+   padding: 160px 0 30px 0;
+   margin-left: 5vw;
+}
+
+.categories {
+   display: flex;
+   gap: 4vw;
+}
+
+.category {
+   font-size: 1.25vw;
+   cursor: pointer;
+   color: #666;
+   padding: 0.3rem;
+   padding-bottom: 0.5rem;
+   transition: color 0.3s;
+   display: flex;
+   /* 아이콘과 텍스트를 가로로 정렬 */
+   align-items: center;
+   gap: 0.5rem;
+   /* 텍스트와 이미지 간격 */
+}
+
+.category-icon {
+   width: 1.5vw;
+   /* 아이콘 크기 조절 */
+   height: auto;
+   order: -1;
+   /* 이미지가 텍스트 왼쪽에 오도록 설정 */
+}
+
+.category.active {
+   color: #000;
+   font-weight: 600;
+}
+
+.search {
+   display: flex;
+}
+
+.search input[type="text"] {
+   font-size: 0.938vw;
+   width: 14.7vw;
+   padding: 0.5rem 0px;
+   border: none;
+   background-color: #f6f6f6;
+   border-bottom: 1px solid #8F8F8F;
+}
+
+.search-btn-students {
+   border: none;
+   background: transparent;
+   border-bottom: 1px solid #8F8F8F;
+}
+
+.search-btn-students img {
+   width: 1.5vw;
+   /* 검색 아이콘 크기 */
+   height: auto;
+}
+
+@media (max-width: 760px) {
+   .profile-header {
+      margin-top: 30vw;
+      flex-direction: column;
+      padding: 0;
+   }
+
+   .categories {
+      gap: 9vw;
+   }
+
+   .category {
+      font-size: 3.562vw;
+   }
+
+   .category-icon {
+      width: 4vw;
+      /* 모바일에서 아이콘 크기 조절 */
+   }
+
+   .search {
+      padding-top: 5vw;
+   }
+
+   .search input[type="text"] {
+      width: 81vw;
+      font-size: 3.562vw;
+   }
+
+   .search-btn-students img {
+      width: 4.053vw;
+   }
+}

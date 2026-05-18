@@ -1,0 +1,349 @@
+.video-container,
+.section-container,
+.slogan-container {
+   width: 100vw;
+   height: 100vh;
+
+   margin: 0;
+   padding: 0;
+   display: flex;
+   align-items: center;
+   transition: transform 0.5s ease;
+}
+
+.webmain {
+   position: relative;
+   overflow: hidden;
+   background: #F6F6F6;
+   z-index: -1;
+}
+
+.webmain-title {
+   margin-top: -5vw;
+   width: 100vw;
+   position: absolute;
+   top: 0;
+   z-index: -1;
+
+}
+
+.webmain-right,
+.webmain-left {
+   display: flex;
+   flex-direction: column;
+   top: 20vh;
+   /* Adjust this based on desired positioning */
+   transition: transform 0.5s ease;
+}
+
+.webmain-text {
+   justify-content: space-between;
+   width: 100vw;
+   height: 100vh;
+   display: flex;
+   position: relative;
+   margin-top: 90vw;
+}
+
+.webmain-right {
+   margin-left: 5vw;
+}
+
+.sound-button {
+   position: absolute;
+   /* left: 5.208vw;
+   bottom: 14.815vh; */
+   right: 5.208vw;
+   bottom: 6.481vh;
+   width: 1.667vw;
+   height: 2.778vh;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   cursor: pointer;
+   z-index: 1000 !important;
+}
+
+.wave {
+   width: 0.156vw;
+   /* 바의 너비 */
+   height: 100%;
+   /* 초기 높이 */
+   background-color: #8F8F8F;
+   animation: waveBar 1s infinite ease-in-out;
+   animation-play-state: paused;
+}
+
+.wave:nth-child(1) {
+   animation-delay: 0.2s;
+}
+
+.wave:nth-child(2) {
+   animation-delay: 0.2s;
+}
+
+.wave:nth-child(3) {
+   animation-delay: 0.4s;
+}
+
+.wave:nth-child(4) {
+   animation-delay: 0.6s;
+}
+
+.wave:nth-child(5) {
+   animation-delay: 0.8s;
+}
+
+@keyframes waveBar {
+
+   0%,
+   100% {
+      height: 20%;
+      /* 최소 높이 */
+   }
+
+   50% {
+      height: 100%;
+      /* 최대 높이 */
+   }
+}
+
+
+
+.webmain-left {
+   margin-top: -2vw;
+   margin-right: 5vw;
+}
+
+.webmain-left span {
+   text-align: right;
+}
+
+.webmain span {
+   font-family: 'Montserrat';
+   font-size: 1.302vw;
+   font-weight: 800;
+   color: #8F8F8F;
+   margin-bottom: 1px;
+}
+
+.slogan-container {
+   background: #F6F6F6;
+   padding-top: 30vw;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   will-change: transform;
+   /* GPU 가속 활성화 */
+}
+
+
+.slogan-img {
+   background: #F6F6F6;
+   width: 90vw;
+   height: auto;
+   margin: 0 auto;
+   display: block;
+}
+
+.dmd-img {
+   margin-top: 9vw;
+   text-align: center;
+}
+
+.slogan-text {
+   margin-top: 1.87vw;
+   width: 80vw;
+   margin-right: -30vw;
+   margin-left: auto;
+}
+
+.slogan-text p {
+   text-align: left;
+   font-size: 1.2vw;
+   line-height: 34px;
+}
+
+.word-title {
+   margin: 0;
+   padding: 0;
+   height: 4vh;
+   display: flex;
+}
+
+.word-title img {
+   width: 4.792vw;
+   height: 2.396vw;
+   margin-left: 20vw;
+}
+
+.word-text {
+   text-align: center;
+   justify-content: center;
+   margin-top: 40vw;
+   width: 80vw;
+   margin-right: -30vw;
+   margin-left: auto;
+}
+
+.word-text p {
+   text-align: left;
+   font-size: 1.2vw;
+   line-height: 2vw;
+}
+
+.ar-container {
+   display: flex;
+   justify-content: flex-end;
+   width: 100vw;
+   margin-bottom: 27vw;
+   margin-top: 13.854vw;
+   margin-right: 10vw;
+}
+
+.ar-container img {
+   width: 4vw;
+   height: 4vw;
+   margin-left: 1vw;
+}
+
+.video-container.in-view,
+.section-container.in-view,
+.slogan-container.in-view {
+   transform: scale(1.05);
+}
+
+.final-video {
+   width: 100%;
+   height: 100vh;
+   object-fit: cover;
+}
+
+.webmain-video {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+}
+
+.word-container {
+   position: relative;
+   background-color: transparent;
+   /* 배경색 제거 */
+}
+
+
+.word-motion {
+   top: 0;
+   position: absolute;
+   z-index: -1;
+}
+
+.mainhome {
+   margin: 0;
+   overflow-x: hidden;
+}
+
+.mobile-container {
+   display: none;
+}
+
+@media (max-width: 760px) {
+   .video-container {
+      display: none;
+   }
+
+   .webmain {
+      display: none;
+   }
+
+   .slogan-container {
+      display: none;
+   }
+
+   .motif-container {
+      display: none;
+   }
+
+   .mobile-container {
+      display: block;
+   }
+
+   .mobile-container img {
+      width: 100vw;
+   }
+
+   .mobile-text {
+      margin-left: 5vw;
+      margin-right: 5vw;
+      display: flex;
+      justify-content: space-between;
+      font-size: 3.054vw;
+      line-height: 5vw;
+   }
+}
+
+body.dark-mode {
+   background-color: #2d2d2d;
+}
+
+body.dark-mode .main_footer {
+   background-color: #2d2d2d;
+   border-top: solid 0.05vw #fff;
+
+}
+
+body.dark-mode .video-container,
+body.dark-mode .section-container,
+body.dark-mode .slogan-container {
+   background-color: #2d2d2d;
+   color: #fff;
+}
+
+body.dark-mode .word-container {
+   background-color: transparent;
+   /* 다크모드에서 배경 투명 */
+}
+
+body.dark-mode .word-motion {
+   z-index: -1;
+   /* 다크모드에서 보이도록 z-index 설정 */
+   opacity: 1;
+   /* 숨겨졌을 경우 대비 */
+}
+
+body.dark-mode .webmain {
+   background: #2d2d2d;
+}
+
+body.dark-mode .webmain span {
+   color: #fff;
+   /* 텍스트 색상 변경 */
+}
+
+body.dark-mode .slogan-container {
+   background: #2d2d2d;
+}
+
+body.dark-mode .slogan-container img {
+   background: #2d2d2d;
+}
+
+
+body.dark-mode .slogan-text p {
+   color: #fff;
+   /* 슬로건 텍스트 색상 */
+}
+
+body.dark-mode .word-text p {
+   color: #fff;
+}
+
+body.dark-mode .wave {
+   background-color: #fff;
+   /* 사운드 버튼 파형 색상 */
+}
+
+body.dark-mode .mobile-text {
+   color: #fff;
+}

@@ -1,0 +1,237 @@
+/* Guestbook */
+.guestbook-container {
+    margin: 116px 100px 0 100px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.guestbook-input-area {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 180px;
+}
+
+.guestbook-input-area .title {
+    width: 913.27px;
+    height: 79.43px;
+    display: flex;
+    text-align: left;
+    align-items: center;
+    margin-bottom: 86px;
+
+    background-image: url(./assets/title_bg.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.guestbook-input-area .title h1 {
+    font-family: 'pretendard-semiBold', sans-serif;
+    font-size: 48px;
+    letter-spacing: -2%;
+    margin: 0 0 0 8px;
+}
+
+/* GuestbookForm */
+.message-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.toFrom {
+    display: inline-flex;
+    gap: 11px;
+}
+
+.toFrom label {
+    height: 61.27px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    
+    background-color: #E8E8E8;
+    border-radius: 3000px;
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 22px;
+    line-height: 34px;
+    letter-spacing: -2%;
+    color: rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+
+.toInput {
+    width: 304.19px;
+}
+
+.fromInput {
+    width: 335.61px;
+}
+
+.toFrom label span {
+    font-family: 'Pretendard-medium', sans-serif;
+    margin-right: 5px;
+    white-space: nowrap;
+}
+
+.toFrom label input {
+    flex: 1; /* input이 남은 공간을 채우도록 설정 */
+    min-width: 0; /* 최소 너비 */
+    max-width: 100%; /* 최대 너비 label 내부로 제한 */
+    padding: 0;
+
+    background: none;
+    border: none;
+    outline: none;
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 22px;
+    line-height: 34px;
+    letter-spacing: -2%;
+    color: rgba(0, 0, 0, 0.5);
+
+    box-sizing: border-box;
+    white-space: nowrap; /* 텍스트 한 줄 유지 */
+    overflow: hidden; /* 넘치는 텍스트 숨기기 */
+    text-overflow: ellipsis; /* 넘치는 텍스트에 '...' 표시 */
+}
+
+.messageText {
+    width: 100%;
+    height: 152.26px;
+    display: flex;
+    padding: 0 32px;
+    margin: 20px 0;
+    box-sizing: border-box;
+    background-color: #E8E8E8;
+    border-radius: 20px;
+}
+
+.messageText textarea {
+    flex: 1;
+    min-width: 0;
+    max-width: 100%;
+    padding: 0;
+    margin: 18px 0;
+
+    background: none;
+    border: none;
+    outline: none;
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 22px;
+    line-height: 34px;
+    letter-spacing: -2%;
+    color: rgba(0, 0, 0, 0.5);
+
+    box-sizing: border-box;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.submitBtn {
+    width: 100%;
+    height: 77.2px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 18px;
+    background-color: #2B2B2B;
+    font-family: 'Pretendard-semiBold', sans-serif;
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -2%;
+    color: #DBFF00;
+    cursor: pointer;
+}
+
+/* MessageList */
+.message-list-container {
+    width: 100%;
+    display: flex;
+    margin: 60px 0 90px 0;
+    gap: 22px;
+}
+
+.message-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.message-list-container {
+    display: grid;
+    padding: 0;
+    margin: 60px 0 90px 0;
+    grid-template-columns: repeat(auto-fit, minmax(408.2px, 1fr)); /* 반응형 열 */
+    gap: 22px;
+}
+
+.message-card-gb {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 0 33px;
+
+    font-size: 22px;
+    line-height: 34px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.character {
+    width: 62px;
+    height: auto;
+    margin: 31px 0 43px 0;
+}
+
+.toName span, .fromName {
+    font-family: 'Pretendard-medium', sans-serif;
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.toName {
+    font-family: 'Pretendard-semiBold', sans-serif;
+}
+
+.msgContent {
+    margin: 12px 0 49px 0;
+    font-family: 'Pretendard-regular', sans-serif;
+    color: #000;
+    white-space: pre-wrap; /* 줄바꿈과 공백 유지*/
+}
+
+.fromName {
+    text-align: right;
+    margin-bottom: 37px;
+}
+
+
+/* 작은 화면에 맞춘 레이아웃 조정 */
+@media (max-width: 976px) {
+    /* toFrom 세로 정렬 */
+    .toFrom {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* 제목 영역 너비 조정 */
+    .guestbook-input-area .title {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+    
+    /* 제목 텍스트 크기도 조정 */
+    .guestbook-input-area .title h1 {
+        font-size: 32px;
+        margin-left: 5px;
+    }
+}

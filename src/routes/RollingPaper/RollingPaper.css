@@ -1,0 +1,167 @@
+.rolling-paper {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 21.57vh;
+}
+
+h1 {
+    margin-bottom: 3.52vh;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    /* Semibold */
+    font-size: 2.5vw;
+    line-height: 2.59vh;
+}
+
+.explanation {
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 1.15vw;
+    line-height: 2.96vh;
+    color: #000;
+}
+
+.message-scroll-container {
+    margin-top: 5vh;
+    display: flex;
+    flex-wrap: wrap;
+    /* 줄바꿈 허용 */
+    justify-content: center;
+    /* 메시지 박스 중앙 정렬 */
+    width: 100%;
+    gap: 3vw;
+    scrollbar-width: none;
+    overflow-x: auto;
+}
+
+.message-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.message-card {
+    width: 24.28vw;
+    height: 43.2vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 5% 0;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.message-card:nth-child(1) {
+    margin-left: 5.21vw;
+}
+
+.message-card:last-child {
+    margin-right: 5.21vw;
+}
+
+.message-card.search-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* 검색 결과일 때만 오른쪽 마진 제거 */
+    margin-right: 0;
+}
+
+/* 검색 활성화 시 메시지 카드 페이드 인 애니메이션 */
+.message-card.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-scroll-container.search-active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.message_box {
+    width: auto;
+    height: 35.00vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 70px;
+    font-family: 'Pretendard-medium', sans-serif;
+}
+
+
+.messageTxt {
+    margin-bottom: 10.37vh;
+    font-size: 1.25vw;
+    color: #000;
+    white-space: normal;
+    overflow-wrap: break-word;
+    /* 텍스트가 박스를 넘치지 않도록 설정 */
+}
+
+.majorName {
+    text-align: center;
+    font-size: 1.146vw;
+    line-height: 1.5vh;
+    color: #8F8F8F;
+}
+
+.search-container {
+    height: 2.96vh;
+    display: flex;
+    text-align: left;
+    align-items: flex-start;
+    padding-right: 0.63vw;
+    margin: 1.11vh 0 3.98vh 58%;
+    border-bottom: 0.093vh solid #8F8F8F;
+}
+
+.search-input {
+    height: 1.67vh;
+    text-align: left;
+    padding: 0.35vw 0;
+
+    font-family: 'Pretendard-regular', sans-serif;
+    font-size: 0.94vw;
+    color: #8F8F8F;
+    border: none;
+    background: none;
+    outline: none;
+    line-height: 1.67vh;
+}
+
+.search-input:focus {
+    outline: auto;
+    color: #000;
+}
+
+.search-btn {
+    width: 1.04vw;
+    height: 1.85vh;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-icon {
+    width: 1.2vw;
+    padding-left: 6.979%;
+    padding-right: 0.625%;
+}

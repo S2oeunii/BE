@@ -1,0 +1,138 @@
+.design-motif-container {
+   position: relative;
+   width: 100vw;
+   height: 100vh;
+   display: flex;
+   overflow: hidden;
+   justify-content: center;
+   align-items: center;
+   transition: background-color 0.5s ease;
+   /* 배경색 전환 효과 */
+   -ms-overflow-style: none;
+   /* 인터넷 익스플로러 */
+   scrollbar-width: none;
+   /* 파이어폭스 */
+}
+
+.motif-img-container::-webkit-scrollbar {
+   display: none;
+
+}
+
+.motif-img-container {
+   width: 100vw;
+   height: 100vh;
+   overflow-y: auto;
+   overflow-x: hidden;
+   position: relative;
+}
+
+.motifbg {
+   width: 280vw;
+   height: 100vh;
+   position: absolute;
+   top: 0;
+   left: 0;
+   z-index: 1;
+   animation: scrollBackground 20s linear infinite;
+   pointer-events: none;
+   opacity: 0;
+   /* 초기 상태에서 숨김 */
+   transition: opacity 0.3s ease;
+   /* 보이고 숨길 때 부드러운 전환 */
+}
+
+@keyframes scrollBackground {
+   0% {
+      transform: translateX(0);
+   }
+
+   100% {
+      transform: translateX(-100vw);
+   }
+}
+
+.motifimg {
+   width: 90vw;
+   height: auto;
+   position: relative;
+   top: 20vh;
+   margin-left: -40vw;
+   margin-bottom: 40vh;
+   transition: transform 0.3s ease-in-out, fill 0.5s ease;
+   /* SVG 색상 전환 */
+   z-index: 1;
+}
+
+.motif-text-container {
+   width: 40vw;
+   position: absolute;
+   top: 72vh;
+   left: 60vw;
+   transform: translateX(-50%);
+   text-align: left;
+   z-index: 2;
+   transition: color 0.5s ease;
+   /* 텍스트 색상 전환 효과 */
+}
+
+.motif-title {
+   display: flex;
+   align-items: center;
+   font-size: 2.5vw;
+   margin-bottom: 2vh;
+}
+
+.motif-title h2 {
+   font-size: 2.5vw;
+   margin-right: 1vw;
+}
+
+.motif-title span {
+   font-size: 1.042vw;
+
+   margin-top: 2.3vh;
+}
+
+.motif-title img {
+   height: auto;
+   margin-left: 16vw;
+}
+
+.motif-text-container p {
+   width: 35vw;
+
+   font-size: 1.146vw;
+
+   line-height: 3.2vh;
+   overflow-wrap: break-word;
+}
+
+.motif-text-container.text-white {
+   color: white;
+   /* 흰색 텍스트 */
+}
+
+.fadeInUp {
+   animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+   from {
+      opacity: 0;
+      transform: translateY(20px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+.motif-text-container {
+   opacity: 1;
+   transform: translateY(0);
+   transition: none;
+}
+
+/* 기존 스타일 유지 */

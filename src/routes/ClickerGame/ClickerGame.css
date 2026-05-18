@@ -1,0 +1,281 @@
+main {
+    padding: 0;
+    margin: 0;
+}
+
+.contents {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 17.57vh;
+}
+
+.back, .backImg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    pointer-events: none;
+    z-index: -10;
+}
+
+.character_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.character_box-img {
+    margin-top: 5.1vh;
+    font-family: 'Pretendard-semiBold', sans-serif;
+    font-size: 2.5vw;
+    line-height: 1.46vh;
+}
+
+.character {
+    display: flex;
+    justify-content: center;
+}
+
+.character p {
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 1.56vw;
+    line-height: 3.89vh;
+    opacity: .5;
+}
+.img_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 2.86vh;
+}
+
+.character_img {
+    transition: height 0.1s ease-in-out;
+}
+
+.heightBounce {
+    animation: heightBounce 0.3s ease-in-out;
+}
+
+@keyframes heightBounce {
+    0%, 100% {
+        height: 100%;
+    }
+    50% {
+        height: 80%;
+    }
+}
+
+.click-bar {
+    width: 26.54vw;
+    height: 3.90vh;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding: 0 1.20vw;
+
+    background-image: url(/img/clicker/click-bar.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.progress {
+    border-top: solid 0.67vh #DBFF00;
+    transition: width 0.2s ease;
+}
+
+.hint_contents {
+    position: relative;
+    display: flex;
+    align-items: center;
+    align-self: flex-end;
+    padding-bottom: 6.39vh;
+    margin-top: -5vh;
+    margin-right: 5.42vw;
+    gap: 2.24vw;
+    transition: margin-top 0.3s ease;
+}
+
+.hint_txt {
+    display: flex;
+    text-align: right;
+    font-family: 'Galmuri9', sans-serif;
+    font-size: 0.78vw;
+    line-height: 150%;
+    color: #7A7A7A;
+}
+
+.hint_btn {
+    cursor: pointer;
+}
+
+.hint_btn:hover {
+    content: url('/img/clicker/hint_hover.svg');
+}
+
+.screenshot_buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: flex-end;
+    margin-top: -10.78vh;
+    margin-right: 5.42vw;
+    row-gap: 2.78vh;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease, pointer-events 0.3s ease;
+}
+
+.screenshot_buttons.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.screenshot_buttons:last-child {
+    margin-bottom: 2.78vh;
+}
+
+.screenshot_buttons button{
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.particle {
+    position: absolute;
+    width: 0.78vw;
+    height: 0.78vw;
+    background-color: #DBFF00;
+    opacity: 0.8;
+    border-radius: 50%;
+    animation: particle-animation 1s ease-out forwards;
+}
+
+@keyframes particle-animation {
+    0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(calc(var(--x) * 1px), calc(var(--y) * 1px)) scale(0.5);
+        opacity: 0;
+    }
+}
+
+.info_slogan-container {
+    position: relative;
+}
+
+.info_slogan {
+    position: absolute;
+    top: -3.5vh;
+    left: 50%;
+    width: 51.15vw;
+    height: auto;
+    transform: translateX(-50%);
+}
+
+.screenshot-preview {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.5); /* 중앙 위치와 초기 크기 */
+    animation: popOut 0.5s ease forwards;
+    z-index: 1000; /* 화면 최상단 위치 */
+}
+
+@keyframes popOut {
+    0% {
+        transform: translate(-50%, -50%) scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+.screenshot-preview {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.5);
+    animation: popOut 0.5s ease forwards;
+    z-index: 1000; /* 화면 최상위 위치 */
+}
+
+.polaroid-frame {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    padding: 2vh;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+}
+
+.polaroid-frame::after {
+    content: "Kaywon DMD 2024 BE[biː]"; /* 캡션 텍스트 */
+    display: block;
+    margin-top: 1vh;
+    font-size: 1.5vh;
+    color: #555;
+}
+
+.screenshot-preview img {
+    border-radius: 10px;
+}
+
+@keyframes floatUpLeft {
+    0% {
+        opacity: 1;
+        transform: translate(-30px, 10px);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-30px, -20px);
+    }
+}
+
+@keyframes floatUpRight {
+    0% {
+        opacity: 1;
+        transform: translate(30px, 15px);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(30px, -15px);
+    }
+}
+
+.float-text-left,
+.float-text-right {
+    position: absolute;
+    color: #DBFF00;
+    font-size: 1.15vw;
+    font-family: 'Galmuri9', sans-serif;
+    line-height: 180%;
+}
+
+.float-text-left {
+    top: 46%;
+    animation: floatUpLeft 2s ease forwards;
+}
+
+.float-text-right {
+    top: 55%;
+    animation: floatUpRight 2s ease forwards;
+}

@@ -1,0 +1,79 @@
+.project-header {
+   display: flex;
+   margin-top: 7.5vw;
+   margin-left: 4.5vw;
+   margin-right: 6.4vw;
+   margin-bottom: 2vw;
+   text-align: center;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.project-header ul {
+   display: flex;
+   list-style: none;
+}
+
+.project-header ul li {
+   color: #B4B4B4;
+   border: 2px solid #B4B4B4;
+   padding: 9px 18px;
+   margin: 0.6vw;
+   border-radius: 11px;
+   /* 기본 색상 */
+}
+
+.project-header ul li.active {
+   color: black;
+   border: 2px solid black;
+
+   /* 선택된 카테고리의 색상 */
+}
+
+.project-check {
+   display: flex;
+   align-items: center;
+}
+
+.project-check input[type="checkbox"] {
+   display: none;
+   /* 기본 체크박스 숨기기 */
+}
+
+.project-check label {
+   display: flex;
+   align-items: center;
+   cursor: pointer;
+   color: #B4B4B4;
+   /* 기본 텍스트 색상 */
+}
+
+.project-check label::before {
+   content: "";
+   display: inline-block;
+   width: 40px;
+   height: 40px;
+   border: 1px solid #B4B4B4;
+   /* 기본 색상 */
+   margin-right: 1.04vw;
+   /* 텍스트와 간격 */
+}
+
+/* 체크박스가 체크되었을 때 스타일 */
+.project-check input[type="checkbox"]:checked+label::before {
+   border: none;
+   background: #DBFF00;
+   /* 체크 시 색상 변경 */
+}
+
+.project-check input[type="checkbox"]:checked+label {
+   color: black;
+   /* 체크 시 텍스트 색상 변경 */
+}
+
+
+@media (max-width: 760px) {
+   .project-header {
+      display: none;
+   }
+}

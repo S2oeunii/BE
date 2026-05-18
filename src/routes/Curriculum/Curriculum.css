@@ -1,0 +1,53 @@
+body {
+   margin: 0;
+   padding: 0;
+}
+
+.banner-section {
+   margin-top: 20vw;
+   position: relative;
+   margin-bottom: 5vh;
+   text-align: center;
+}
+
+.banner-section h2 {
+   font-family: 'Montserrat';
+
+   font-weight: 600;
+   font-size: 3vw;
+   /* 화면 너비에 따라 폰트 크기 설정 */
+   margin-bottom: 1.865vh;
+}
+
+.banner-section .dmd-icon {
+   width: 27.083vw;
+   margin-bottom: 1.646vw;
+}
+
+.banner-explanation {
+   width: 43vw;
+   /* 중앙 정렬할 너비 설정 */
+   margin: 2vh auto 0 auto;
+   /* 상단 여백 7vh, 좌우 중앙 정렬 */
+   font-size: 1vw;
+   /* 화면 너비에 따라 폰트 크기 설정 */
+   line-height: 160%;
+   text-align: center;
+   /* 텍스트 자체도 중앙 정렬 */
+}
+
+.roadmapSection {
+   width: 100%;
+   text-align: center;
+   margin-bottom: 10vh;
+}
+
+.roadmap {
+   width: 70vw;
+   /* 화면 너비의 70% */
+   margin: 0 auto;
+}
+
+.scrolldown-btn {
+   margin-top: 14vw;
+}

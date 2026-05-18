@@ -1,0 +1,193 @@
+.main_main {
+    margin: 0;
+}
+
+.project-detail {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+.project-x {
+    position: absolute;
+    top: 4vw;
+    right: 4vw;
+    z-index: 1000;
+}
+
+.project-x img {
+    width: 2.188vw;
+}
+
+.project-detail-main {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+}
+
+.img-container {
+    position: relative;
+    /* 버튼의 위치를 컨테이너 기준으로 설정 */
+    margin: 0;
+    padding: 0;
+}
+
+.project-image {
+    margin: 0;
+    padding: 0;
+    width: 50vw;
+    height: 56.25vw;
+    object-fit: cover;
+}
+
+/* 버튼을 컨테이너 안에서 고정 */
+.img-container button {
+    position: absolute;
+    /* img-container 내부 기준으로 고정 */
+    bottom: 2vw;
+    /* 이미지 컨테이너의 하단 기준 위치 */
+    left: 1vw;
+    /* 이미지 컨테이너의 좌측 기준 위치 */
+    background: transparent;
+    padding: 0.5vw 1vw;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    /* 이미지 위에 버튼 표시 */
+}
+
+.img-container button img {
+    width: 4.859vw;
+}
+
+.detail-explanation {
+    position: relative;
+    width: 43%;
+    margin-top: 5vw;
+    padding-left: 3vw;
+    height: 51.25vw;
+}
+
+.project-field-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5vw;
+}
+
+.project_field {
+    background: #DBFF00;
+    border-radius: 6px;
+    padding: 6px 8px;
+    margin-right: 0.938vw;
+}
+
+.project-team-detail {
+    border: 1px solid #000;
+    border-radius: 6px;
+    padding: 6px 8px;
+}
+
+.detail-explanation h1 {
+    margin-top: 1vw;
+    font-size: 2.5vw;
+    margin-bottom: 1vw;
+    color: #000;
+}
+
+.project-introduce-detail {
+    font-size: 1.4vw;
+    font-weight: 700;
+    margin-bottom: 0.677vw;
+}
+
+.detail-explanation p {
+    font-size: 1vw;
+    line-height: 1.5;
+    color: #333;
+}
+
+.project-content {
+    width: 42.969vw;
+    position: absolute;
+    bottom: 0;
+    margin-bottom: 1vw;
+}
+
+.project-content p {
+    font-size: 1vw;
+    color: #666;
+    margin: 0.5vw 0;
+}
+
+.project-content span {
+    font-weight: 500;
+    margin-right: 7px;
+}
+
+.project-kr {
+    border-top: 4px solid #666;
+    padding-top: 2vw;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.scrolldown-btn {
+    margin-top: 3vw;
+    color: black;
+}
+
+@media (max-width: 760px) {
+    .project-detail-main {
+        flex-direction: column;
+    }
+
+    .project-image {
+        width: 100vw;
+        height: auto;
+    }
+
+    .img-container button img {
+        width: 10vw;
+        margin-left: 83vw;
+    }
+
+    .detail-explanation {
+        margin-left: 5vw;
+        width: 86vw;
+        margin-right: 5vw;
+        height: auto;
+    }
+
+    .project-field-container {
+        margin-bottom: 4.868vw;
+    }
+
+    .detail-explanation h1 {
+        font-size: 7.125vw;
+        margin-bottom: 9.605vw;
+    }
+
+    .project-introduce-detail {
+        margin-bottom: 2.632vw;
+    }
+
+    .detail-explanation p {
+        font-size: 3.054vw;
+    }
+
+    .project-content {
+        width: auto;
+        margin-top: 9.605vw;
+        position: relative;
+        margin-bottom: 4.474vw;
+    }
+
+    .scrolldown-btn {
+        display: none;
+    }
+}

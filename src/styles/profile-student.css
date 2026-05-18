@@ -1,0 +1,124 @@
+/* 전체 컨테이너 */
+.students-container {
+   margin: 0;
+   padding: 0;
+}
+
+/* 프로필 리스트 */
+.profile-list {
+   max-width: 92.3vw;
+   margin-left: 5vw;
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   padding: 40px 0;
+}
+
+
+/* profile-student.css */
+
+.profile-item {
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 90px;
+}
+
+.profile-img {
+   width: 16vw;
+   height: 16vw;
+   object-fit: cover;
+   margin-bottom: 15px;
+   transition: transform 0.3s ease;
+   /* 호버 시 부드럽게 확대되도록 설정 */
+}
+
+.profile-item img:hover {
+   transform: scale(1.03);
+   /* 이미지가 5% 확대 */
+}
+
+.profile-item p {
+   margin: 5px 0;
+   font-size: 1.042vw;
+   font-weight: 400;
+   color: rgba(0, 0, 0, 0.5);
+}
+
+.profile-item p:nth-child(2) {
+   font-weight: 600;
+   color: #000;
+   font-size: 1.563vw;
+}
+
+.profile-item.empty-item {
+   width: 200px;
+   height: 200px;
+   background-color: transparent;
+   border: none;
+}
+
+@media (max-width: 760px) {
+   .profile-list {
+      grid-template-columns: repeat(2, 1fr);
+      padding: 0;
+      margin-left: 7vw;
+   }
+
+   .profile-item {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      margin-top: 8.142vw;
+   }
+
+   .profile-item img {
+      width: 39vw;
+      height: 39vw;
+      margin-bottom: 2vw;
+   }
+
+   .profile-item p {
+      margin: 3px 0;
+      font-size: 3.053vw;
+   }
+
+   .profile-item p:nth-child(2) {
+      font-weight: 600;
+      color: #000;
+      font-size: 4.58vw;
+
+   }
+
+   .profile-item.empty-item {
+      display: none;
+   }
+
+   .major-icon {
+      display: none;
+   }
+}
+
+/* 이미지와 아이콘을 감싸는 래퍼 */
+.profile-img-wrapper {
+   position: relative;
+   display: inline-block;
+}
+
+/* 호버 시 나타날 아이콘 */
+.major-icon {
+   width: 18.479vw;
+   position: absolute;
+   top: 45%;
+   left: 45%;
+   transform: translate(-50%, -50%);
+   opacity: 0;
+   /* 기본 상태에서 숨김 */
+   transition: opacity 0.3s ease;
+   /* 부드러운 나타남 효과 */
+   pointer-events: none;
+   /* 아이콘 클릭 방지 */
+}
+
+/* 이미지에 호버할 때 아이콘을 표시 */
+.profile-img-wrapper:hover .major-icon {
+   opacity: 1;
+   /* 호버 시 아이콘 보임 */
+}

@@ -1,0 +1,118 @@
+.convergence-section {
+   background-size: cover;
+   color: #000;
+   margin-top: 10vh;
+   margin-bottom: 20vh;
+   display: flex;
+   /* Ensure parent container uses flex to center the child */
+   flex-direction: column;
+   align-items: center;
+   /* Horizontally center items */
+   justify-content: center;
+   /* Vertically center items */
+   height: 100vh;
+}
+
+.section-container {
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   height: 70vh;
+}
+
+
+.text-section {
+   width: 100vw;
+   height: 40vh;
+   text-align: left;
+   margin-left: 10vw;
+}
+
+.text-section h2 {
+   font-family: 'Montserrat';
+
+   color: #373737;
+   font-size: 2.5vw;
+   /* 화면 너비에 따라 폰트 크기 설정 */
+   font-weight: 600;
+   line-height: 1.5;
+   margin-bottom: 3vh;
+}
+
+.text-section p {
+   font-size: 1.5vw;
+   /* 화면 너비에 따라 폰트 크기 설정 */
+   font-weight: 600;
+   color: #373737;
+   line-height: 1.4;
+}
+
+.circle-container {
+   width: 47vw;
+   /* 화면 너비의 45%로 설정 */
+   height: 47vw;
+   max-width: 25vw;
+   /* 최대 너비 제한 */
+   max-height: 25vw;
+   position: relative;
+}
+
+.circle {
+   position: absolute;
+   width: 16.927vw;
+   /* 화면 너비에 따라 크기 설정 */
+   height: 16.927vw;
+   border: 1px solid black;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   cursor: pointer;
+   transition: background-color 0.3s, color 0.3s;
+   font-size: 1vw;
+   /* 텍스트 크기 조정 */
+}
+
+.circle p {
+   font-size: 1vw;
+   font-family: 'Montserrat';
+}
+
+.circle:hover {
+   background-color: black;
+   color: white;
+   border: 1px solid #F6F6F6;
+}
+
+.design {
+   top: 15%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+}
+
+.media {
+   top: 60%;
+   left: 25%;
+   transform: translate(-50%, -50%);
+}
+
+.technology {
+   top: 60%;
+   left: 75%;
+   transform: translate(-50%, -50%);
+}
+
+.about-section {
+   margin-top: 7vh;
+   margin-left: 77vw;
+   /* 화면 너비에 비례한 여백 설정 */
+   display: flex;
+}
+
+.about-section p {
+   font-size: 1.2vw;
+   /* 화면 너비에 따라 폰트 크기 설정 */
+   padding-right: 5vw;
+}

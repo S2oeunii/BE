@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 해상도 1920*1080 고정 */
+.credit-page {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow-y: scroll;
+    scrollbar-width: none; /* Firefox */
+    scroll-behavior: smooth;
+}
+
+.credit-page::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+.background-video {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -5;
+}
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* 검정 투명도 레이어 */
+    z-index: -1;
+}
+
+.left_span, .right_span {
+    position: fixed;
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 1.145vw;
+    line-height: 3.148vh;
+    color: #A1A1A1;
+}
+
+.left_span {
+    top: 14.81vh;
+    left: 5.208vw;
+}
+
+.right_span {
+    right: 5.208vw;
+    bottom: 6.481vh;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 29.2vh;
+    padding-bottom: 16.111vh;
+}
+
+.BE_logo {
+    width: 22.083vw;
+    height: auto;
+}
+
+.logo_txt {
+    width: 100%;
+    margin: 3.8vh 0 10vh 0;
+    font-family: 'Pretendard-medium', sans-serif;
+    font-size: 1.145vw;
+    line-height: 3.148vh;
+    color: #fff;
+}
+
+.content table {
+    width: 39.792vw;
+    margin: 4.4vh 0 23.796vh 0;
+    border-collapse: collapse;
+    font-size: 1.145vw;
+    line-height: 3.148vh;
+    color: #fff;
+}
+
+.content td {
+    vertical-align: top; /* 상단 정렬 */
+    text-align: left;
+    width: 50%;
+    height: 5.37vh;
+    white-space: pre-wrap;
+}
+
+.row-2-tr {
+    height: 8.98vh;
+}
+
+.row-2 {
+    height: 6.481vh;
+}
+
+.team {
+    padding: 0 0.521vw;
+    color: #A1A1A1;
+    font-family: 'Pretendard-medium', sans-serif;
+}
+
+.member-list {
+    font-family: 'Pretendard-regular', sans-serif;
+}

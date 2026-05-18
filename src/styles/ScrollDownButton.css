@@ -1,0 +1,25 @@
+.scrolldown-btn {
+   cursor: pointer;
+   /* margin-top: 30vh; */
+   text-align: center;
+   /* 스크롤 다운 버튼 위치 */
+}
+
+@keyframes scrollAnimation {
+   0% {
+      transform: translateY(0);
+   }
+
+   50% {
+      transform: translateY(1vh);
+      /* 애니메이션 이동 크기를 화면 높이에 비례 */
+   }
+
+   100% {
+      transform: translateY(0);
+   }
+}
+
+.scrolldown-btn img {
+   animation: scrollAnimation 1s ease-in-out infinite;
+}
