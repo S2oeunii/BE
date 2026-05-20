@@ -16,7 +16,6 @@
 
 .motif-img-container::-webkit-scrollbar {
    display: none;
-
 }
 
 .motif-img-container {
@@ -25,6 +24,8 @@
    overflow-y: auto;
    overflow-x: hidden;
    position: relative;
+   scrollbar-width: none;
+   -ms-overflow-style: none;
 }
 
 .motifbg {

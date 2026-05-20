@@ -28,6 +28,15 @@ body::-webkit-scrollbar {
    /* 크롬, 사파리, 엣지에서 스크롤바 숨기기 */
 }
 
+html::-webkit-scrollbar {
+   display: none;
+}
+
+html {
+   scrollbar-width: none;
+   -ms-overflow-style: none;
+}
+
 /* Header
 =============================================================================== */
 .main_header {
