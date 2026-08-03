@@ -9,7 +9,7 @@ export default defineConfig({
       '@': resolve(__dirname, 'src'),
     },
   },
-  base: '/degreeshow/2024/',
+  base: '/',
   server: {
     historyApiFallback: true,
   },
