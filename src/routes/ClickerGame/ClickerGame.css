@@ -5,26 +5,27 @@ main {
 
 .contents {
     width: 100%;
-    height: 100vh;
+    height: calc(100vh - 17.57vh);
     display: flex;
     flex-direction: column;
     align-items: center;
     margin-top: 17.57vh;
 }
 
-.back, .backImg {
-    position: absolute;
+.back {
+    position: fixed;
     top: 0;
     left: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
     width: 100%;
     height: 100vh;
-    object-fit: cover;
     pointer-events: none;
     z-index: -10;
+}
+
+.backImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .character_box {

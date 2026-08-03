@@ -270,7 +270,7 @@ const MainHome = () => {
         <div className="wave"></div>
         <audio
           id="background-audio"
-          src="/degreeshow/2024/sound/main-sound.mp3"
+          src="/sound/main-sound.mp3"
           loop
         ></audio>
       </div>

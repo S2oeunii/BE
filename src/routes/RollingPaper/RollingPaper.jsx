@@ -13,11 +13,11 @@ const RollingPaper = () => {
 
   // 세부전공별 배경 이미지 매핑
   const backgroundByMajor = {
-    "기획 A반": ["/degreeshow/2024/img/RollingPaper/planning-bg-2.svg"],
-    "디자인 B반": ["/degreeshow/2024/img/RollingPaper/design-bg-2.svg"],
-    "디자인 C반": ["/degreeshow/2024/img/RollingPaper/design-bg-2.svg"],
-    "프로그래밍 D반": ["/degreeshow/2024/img/RollingPaper/programming-bg-2.svg"],
-    "전공 심화": ["/degreeshow/2024/img/RollingPaper/design-bg-2.svg"],
+    "기획 A반": ["/img/RollingPaper/planning-bg-2.svg"],
+    "디자인 B반": ["/img/RollingPaper/design-bg-2.svg"],
+    "디자인 C반": ["/img/RollingPaper/design-bg-2.svg"],
+    "프로그래밍 D반": ["/img/RollingPaper/programming-bg-2.svg"],
+    "전공 심화": ["/img/RollingPaper/design-bg-2.svg"],
   };
 
   // 메시지 셔플 함수
@@ -64,7 +64,7 @@ const RollingPaper = () => {
             onChange={handleSearch}
         />
         <button className="search-btn">
-          <img className="search-icon" src="/degreeshow/2024/img/RollingPaper/search_btn.svg" alt="search" />
+          <img className="search-icon" src="/img/RollingPaper/search_btn.svg" alt="search" />
         </button>
       </div>
 

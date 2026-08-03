@@ -195,7 +195,7 @@ const DesignMotif = () => {
   return (
     <div className="design-motif-container">
       <div className="motif-bg-container">
-        <img src="/degreeshow/2024/assets/motif-bg.svg" className="motifbg" alt="Motif_bg" />
+        <img src="/assets/motif-bg.svg" className="motifbg" alt="Motif_bg" />
       </div>
 
       <div className="motif-img-container" ref={motifContainerRef}>

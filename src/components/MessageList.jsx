@@ -4,9 +4,9 @@ function MessageList({ messages }) {
     // 카드 색상 및 그에 따른 텍스트 컬러 지정
     const colors = ['#FFFFFF', '#DBFF00', '#2B2B2B'];
     const imagesByColor = {
-        '#FFFFFF': ['/degreeshow/2024/img/character/octopus-2-3.svg'],
-        '#DBFF00': ['/degreeshow/2024/img/character/rock-2-1.svg'],
-        '#2B2B2B': ['/degreeshow/2024/img/character/rabbit-2-1.svg'],
+        '#FFFFFF': ['/img/character/octopus-2-3.svg'],
+        '#DBFF00': ['/img/character/rock-2-1.svg'],
+        '#2B2B2B': ['/img/character/rabbit-2-1.svg'],
     };
     const textColorsByColor = {
         '#FFFFFF': { 

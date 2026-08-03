@@ -34,7 +34,7 @@ const Credit = () => {
           playsInline
           className="video-background"
         >
-          <source src="/degreeshow/2024/img/credit/credit-30.webm" type="video/mp4" />
+          <source src="/img/credit/credit-30.webm" type="video/mp4" />
         </video>
       </div>
 
@@ -49,7 +49,7 @@ const Credit = () => {
       </span>
 
       <div className="content">
-        <img className='BE_logo' src='/degreeshow/2024/img/credit/BE_logo.svg' alt='logo' />
+        <img className='BE_logo' src='/img/credit/BE_logo.svg' alt='logo' />
 
         <p className='logo_txt'>
           계원예술대학교 디지털미디어디자인과 졸업전시회
@@ -57,7 +57,7 @@ const Credit = () => {
         </p>
 
         <div className='staff-list'>
-          <img className='staff-logo' src='/degreeshow/2024/img/credit/staff.svg' alt='logo' />
+          <img className='staff-logo' src='/img/credit/staff.svg' alt='logo' />
           <table className='staff-member'>
             <tbody>
               <tr>
@@ -105,7 +105,7 @@ const Credit = () => {
         </div>
 
         <div className='branding-list'>
-          <img className='branding-logo' src='/degreeshow/2024/img/credit/branding.svg' alt='logo' />
+          <img className='branding-logo' src='/img/credit/branding.svg' alt='logo' />
           <table className='branding-member'>
             <tbody>
               <tr>
@@ -117,7 +117,7 @@ const Credit = () => {
         </div>
 
         <div className='dmd-list'>
-          <img className='dmd-logo' src='/degreeshow/2024/img/credit/dmd.svg' alt='logo' />
+          <img className='dmd-logo' src='/img/credit/dmd.svg' alt='logo' />
           <table className='dmd-member'>
             <tbody>
               <tr>
@@ -165,7 +165,7 @@ const Credit = () => {
         </div>
 
         <div className='newmedia-list'>
-          <img className='newmedia-logo' src='/degreeshow/2024/img/credit/newmedia.svg' alt='logo' />
+          <img className='newmedia-logo' src='/img/credit/newmedia.svg' alt='logo' />
           <table className='newmedia-member'>
             <tbody>
               <tr className='row-2-tr'>
@@ -187,7 +187,7 @@ const Credit = () => {
         </div>
 
         <div className='video-list'>
-          <img className='video-logo' src='/degreeshow/2024/img/credit/video.svg' alt='logo' />
+          <img className='video-logo' src='/img/credit/video.svg' alt='logo' />
           <table className='video-member'>
             <tbody>
               <tr>
@@ -199,7 +199,7 @@ const Credit = () => {
         </div>
 
         <div className='dmd-4-list'>
-          <img className='dmd-4-logo' src='/degreeshow/2024/img/credit/dmd-4.svg' alt='logo' />
+          <img className='dmd-4-logo' src='/img/credit/dmd-4.svg' alt='logo' />
           <table className='dmd-4-member'>
             <tbody>
               <tr>
@@ -223,7 +223,7 @@ const Credit = () => {
         </div>
 
         <div className='newmedia-4-list'>
-          <img className='newmedia-4-logo' src='/degreeshow/2024/img/credit/newmedia-4.svg' alt='logo' />
+          <img className='newmedia-4-logo' src='/img/credit/newmedia-4.svg' alt='logo' />
           <table className='newmedia-4-member'>
             <tbody>
               <tr>
@@ -240,7 +240,7 @@ const Credit = () => {
 
         {/* 명예 개발자 : 유진(코딩을 도와준 졸업생) */}
 
-        <img className='kaywon_logo' src='/degreeshow/2024/img/credit/kaywon_logo.svg' alt='logo' />
+        <img className='kaywon_logo' src='/img/credit/kaywon_logo.svg' alt='logo' />
       </div>
     </div>
   );

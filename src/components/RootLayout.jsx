@@ -38,12 +38,12 @@ const RootLayout = () => {
     location.pathname === "/Students" ||
     isMobile;
 
-  const [logoSrc, setLogoSrc] = useState("/degreeshow/2024/img/Logo-000.svg");
+  const [logoSrc, setLogoSrc] = useState("/img/Logo-000.svg");
   const [textColor, setTextColor] = useState("#000");
   const [lineColor, setLineColor] = useState("#000");
-  const [instaSrc, setInstaSrc] = useState("/degreeshow/2024/img/footer/insta.svg");
-  const [youtubeSrc, setYoutubeSrc] = useState("/degreeshow/2024/img/footer/youtube.svg");
-  const [blogSrc, setBlogSrc] = useState("/degreeshow/2024/img/footer/blog.svg");
+  const [instaSrc, setInstaSrc] = useState("/img/footer/insta.svg");
+  const [youtubeSrc, setYoutubeSrc] = useState("/img/footer/youtube.svg");
+  const [blogSrc, setBlogSrc] = useState("/img/footer/blog.svg");
 
   // 헤더, 푸터 스타일 변경
   useEffect(() => {
@@ -51,19 +51,19 @@ const RootLayout = () => {
     const isDarkPage = darkModePages.includes(location.pathname.toLowerCase());
 
     if (isDarkPage && isDarkMode) {
-      setLogoSrc("/degreeshow/2024/img/Logo-fff.svg");
+      setLogoSrc("/img/Logo-fff.svg");
       setTextColor("#fff");
       setLineColor(menuOpen ? "#000" : "#fff");
-      setInstaSrc("/degreeshow/2024/img/footer/insta-fff.svg");
-      setYoutubeSrc("/degreeshow/2024/img/footer/youtube-fff.svg");
-      setBlogSrc("/degreeshow/2024/img/footer/blog-fff.svg");
+      setInstaSrc("/img/footer/insta-fff.svg");
+      setYoutubeSrc("/img/footer/youtube-fff.svg");
+      setBlogSrc("/img/footer/blog-fff.svg");
     } else {
-      setLogoSrc("/degreeshow/2024/img/Logo-000.svg");
+      setLogoSrc("/img/Logo-000.svg");
       setTextColor("#000");
       setLineColor("#000");
-      setInstaSrc("/degreeshow/2024/img/footer/insta.svg");
-      setYoutubeSrc("/degreeshow/2024/img/footer/youtube.svg");
-      setBlogSrc("/degreeshow/2024/img/footer/blog.svg");
+      setInstaSrc("/img/footer/insta.svg");
+      setYoutubeSrc("/img/footer/youtube.svg");
+      setBlogSrc("/img/footer/blog.svg");
     }
   }, [isDarkMode, location, menuOpen]);
 
@@ -178,7 +178,7 @@ const RootLayout = () => {
                     <span className="hamburger-title">Curriculum</span>
                     <img
                       className="LinkBg curriculum-LinkBg"
-                      src="/degreeshow/2024/img/LinkBg/curriculum-LinkBg.svg"
+                      src="/img/LinkBg/curriculum-LinkBg.svg"
                       alt="Img"
                     />
                   </Link>
@@ -187,7 +187,7 @@ const RootLayout = () => {
                     <span className="hamburger-title">Project</span>
                     <img
                       className="LinkBg project-LinkBg"
-                      src="/degreeshow/2024/img/LinkBg/project-LinkBg.svg"
+                      src="/img/LinkBg/project-LinkBg.svg"
                       alt="Img"
                     />
                   </Link>
@@ -196,7 +196,7 @@ const RootLayout = () => {
                     <span className="hamburger-title">Students</span>
                     <img
                       className="LinkBg students-LinkBg"
-                      src="/degreeshow/2024/img/LinkBg/students-LinkBg.svg"
+                      src="/img/LinkBg/students-LinkBg.svg"
                       alt="Img"
                     />
                   </Link>
@@ -218,13 +218,13 @@ const RootLayout = () => {
                         </span>
                         <img
                           className="contentsLinkImg"
-                          src="/degreeshow/2024/img/contentsLinkImg.svg"
+                          src="/img/contentsLinkImg.svg"
                           alt="Contents Image"
                         />
                       </div>
                       <img
                         className="LinkBg contents-LinkBg"
-                        src="/degreeshow/2024/img/LinkBg/contents-LinkBg.svg"
+                        src="/img/LinkBg/contents-LinkBg.svg"
                         alt="Background Image"
                       />
                     </div>
@@ -241,7 +241,7 @@ const RootLayout = () => {
                     <span className="hamburger-title">Guestbook</span>
                     <img
                       className="LinkBg guestbook-LinkBg"
-                      src="/degreeshow/2024/img/LinkBg/guestbook-LinkBg.svg"
+                      src="/img/LinkBg/guestbook-LinkBg.svg"
                       alt="Img"
                     />
                   </Link>
@@ -250,7 +250,7 @@ const RootLayout = () => {
                     <span className="hamburger-title">Credit</span>
                     <img
                       className="LinkBg credit-LinkBg"
-                      src="/degreeshow/2024/img/LinkBg/credit-LinkBg.svg"
+                      src="/img/LinkBg/credit-LinkBg.svg"
                       alt="Img"
                     />
                   </Link>

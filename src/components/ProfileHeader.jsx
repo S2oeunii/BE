@@ -9,9 +9,9 @@ const ProfileHeader = ({
 }) => {
   const categories = [
     { name: "All", icon: null }, // All은 아이콘이 없도록 설정
-    { name: "Planner", icon: "/degreeshow/2024/assets/planner-icon.svg" },
-    { name: "Designer", icon: "/degreeshow/2024/assets/designer-icon.svg" },
-    { name: "Programmer", icon: "/degreeshow/2024/assets/programmer-icon.svg" },
+    { name: "Planner", icon: "/assets/planner-icon.svg" },
+    { name: "Designer", icon: "/assets/designer-icon.svg" },
+    { name: "Programmer", icon: "/assets/programmer-icon.svg" },
   ];
 
   return (
@@ -42,7 +42,7 @@ const ProfileHeader = ({
           onChange={(e) => onSearchChange(e.target.value)}
         />
         <button className="search-btn-students">
-          <img src="/degreeshow/2024/assets/search.svg" alt="Search" />
+          <img src="/assets/search.svg" alt="Search" />
         </button>
       </div>
     </div>

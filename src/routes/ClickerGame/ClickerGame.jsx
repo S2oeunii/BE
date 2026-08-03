@@ -287,7 +287,7 @@ const ClickerGame = () => {
       <main ref={screenshotRef}>
         <div className="contents">
           <div className="back">
-            <img className="backImg" src="/degreeshow/2024/img/clicker/clicker-bg.svg" />
+            <img className="backImg" src="/img/clicker/clicker-bg.svg" />
           </div>
 
           <div className="character_box">
@@ -348,7 +348,7 @@ const ClickerGame = () => {
             <div className="info_slogan-container">
               <img
                 className="info_slogan"
-                src="/degreeshow/2024/img/clicker/info_slogan.svg"
+                src="/img/clicker/info_slogan.svg"
                 style={{ opacity: clickCount === 0 ? 1 : 0 }}
               />
             </div>
@@ -369,13 +369,13 @@ const ClickerGame = () => {
 
           <div className={`screenshot_buttons ${finalCharacter ? 'visible' : ''}`}>
             <button onClick={() => handleShareSNS("pinterest")}>
-                <img src="/degreeshow/2024/img/clicker/pinterest.svg" alt="pinterest" />
+                <img src="/img/clicker/pinterest.svg" alt="pinterest" />
             </button>
             <button onClick={() => handleShareSNS("twitter")}>
-                <img src="/degreeshow/2024/img/clicker/twitter.svg" alt="X" />
+                <img src="/img/clicker/twitter.svg" alt="X" />
             </button>
             <button onClick={handleScreenshotDownload}>
-                <img src="/degreeshow/2024/img/clicker/camera.svg" alt="capture" />
+                <img src="/img/clicker/camera.svg" alt="capture" />
             </button>
           </div>
           
@@ -394,7 +394,7 @@ const ClickerGame = () => {
             
             <img
               className="hint_btn"
-              src={isHovered ? "/degreeshow/2024/img/clicker/hint_hover.svg" : "/degreeshow/2024/img/clicker/hint.svg"}
+              src={isHovered ? "/img/clicker/hint_hover.svg" : "/img/clicker/hint.svg"}
               alt="Hint"
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}

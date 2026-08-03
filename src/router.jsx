@@ -54,9 +54,7 @@ export const routes = [
   },
 ];
 
-const router = createBrowserRouter(routes, {
-  basename: "/degreeshow/2024", // 공통 경로 설정
-});
+const router = createBrowserRouter(routes);
 
 
 export default router;
